@@ -137,24 +137,3 @@ if (caps.supportsPatterns) {
 | `custom(...)` | `CHHapticEvent` with intensity + sharpness | `createOneShot(ms, amplitude)` — sharpness ignored |
 | `pattern(...)` | `CHHapticPattern` via `makeAdvancedPlayer` | `createWaveform(timings, amplitudes)` |
 
-## Example App
-
-The `example/` directory contains a full playground app with sections for every
-layer, sliders for the custom parametric API, and buttons for all presets.
-
-```bash
-cd example
-flutter run
-```
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/my-feature`)
-3. Make your changes and add tests
-4. Run `flutter test` to verify
-5. Submit a pull request
-
-## License
-
-MIT — see [LICENSE](LICENSE) for details.
