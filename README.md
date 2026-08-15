@@ -1,7 +1,4 @@
-# native_haptics
-
-[![pub package](https://img.shields.io/pub/v/native_haptics.svg)](https://pub.dev/packages/native_haptics)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+# native_haptics_v
 
 Unified, expressive haptic feedback for iOS and Android. Goes beyond Flutter's
 built-in `HapticFeedback` with semantic types, custom intensity/sharpness,
