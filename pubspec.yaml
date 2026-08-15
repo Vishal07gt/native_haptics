@@ -1,12 +1,6 @@
-name: native_haptics
-description: >
-  Unified, expressive haptic feedback for iOS and Android. Semantic types,
-  custom intensity/sharpness, pattern sequencing, preset library, and
-  capability detection with graceful degradation.
+name: native_haptics_v
+description: > haptics
 version: 0.1.0
-homepage: https://github.com/AniketSindworker/native_haptics
-repository: https://github.com/AniketSindworker/native_haptics
-issue_tracker: https://github.com/AniketSindworker/native_haptics/issues
 
 environment:
   sdk: ^3.11.0
